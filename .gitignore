@@ -6,5 +6,8 @@ dist/
 wheels/
 *.egg-info
 
+#Testing data
+dummy.json
+
 # Virtual environments
 .venv
