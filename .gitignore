@@ -11,3 +11,5 @@ dummy.json
 
 # Virtual environments
 .venv
+
+_schedule_jobs/
